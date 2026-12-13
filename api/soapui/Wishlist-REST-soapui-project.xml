@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:soapui-project id="d069a235-6f5d-4e48-acea-21995400b48f" activeEnvironment="Default environment" name="Wishlist REST" soapui-version="5.7.2" abortOnError="false" runType="SEQUENTIAL" encryptionMode="Not encrypted" projectVersion="" updated="4.3.1 2026-11-18T16:39:06Z" xmlns:con="http://eviware.com/soapui/config">
+    <con:settings/>
+    <con:interface xsi:type="con:RestService" id="3ae8d278-e29e-4616-ac57-04abac48376d" wadlVersion="http://wadl.dev.java.net/2009/02" name="Wishlist API" type="rest" lastUpdated="2026-12-01T21:33:35.678+03:00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <con:settings/>
+        <con:definitionCache type="TEXT" rootPart=""/>
+        <con:endpoints>
+            <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+        </con:endpoints>
+        <con:resource name="Register" path="/api/auth/register" id="67012348-388b-49ae-a9da-8fddb468d047">
+            <con:params/>
+            <con:settings/>
+            <con:parameters/>
+            <con:method name="Register" id="4ef08d42-07c7-4c4d-89bc-b85f0774ef57" method="POST">
+                <con:params/>
+                <con:settings/>
+                <con:parameters/>
+                <con:representation type="REQUEST">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:params/>
+                </con:representation>
+                <con:representation type="RESPONSE">
+                    <con:mediaType>text/plain</con:mediaType>
+                    <con:status>200</con:status>
+                    <con:params/>
+                </con:representation>
+                <con:representation type="RESPONSE">
+                    <con:mediaType>text/plain;charset=UTF-8</con:mediaType>
+                    <con:status>200</con:status>
+                    <con:params/>
+                    <con:element>data</con:element>
+                </con:representation>
+                <con:request name="Register" id="80490ca1-5a44-49ea-beaf-1cbb51527a10" mediaType="application/json">
+                    <con:settings/>
+                    <con:encoding>UTF-8</con:encoding>
+                    <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                    <con:request>{"username":"soapui_user","email":"soapui_user@example.com","password":"Secret123"}</con:request>
+                    <con:credentials>
+                        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                        <con:authType>No Authorization</con:authType>
+                    </con:credentials>
+                    <con:parameters/>
+                </con:request>
+            </con:method>
+        </con:resource>
+        <con:resource name="Login" path="/api/auth/login" id="689b7037-3b94-453c-89a4-28d1cef97c8c">
+            <con:params/>
+            <con:settings/>
+            <con:parameters/>
+            <con:method name="Login" id="822b15f8-626e-48ca-b359-29b2e1e9b6a9" method="POST">
+                <con:params/>
+                <con:settings/>
+                <con:parameters/>
+                <con:representation type="REQUEST">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:params/>
+                </con:representation>
+                <con:representation type="RESPONSE">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:status>200</con:status>
+                    <con:params/>
+                </con:representation>
+                <con:representation type="FAULT">
+                    <con:mediaType xsi:nil="true"/>
+                    <con:status>403</con:status>
+                    <con:params/>
+                    <con:element>data</con:element>
+                </con:representation>
+                <con:request name="Login" id="37723d1f-5e9d-4df1-83de-65936de481a4" mediaType="application/json">
+                    <con:settings/>
+                    <con:encoding>UTF-8</con:encoding>
+                    <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                    <con:request>{"username":"soapui_user","password":"Secret123"}</con:request>
+                    <con:credentials>
+                        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                        <con:authType>No Authorization</con:authType>
+                    </con:credentials>
+                    <con:parameters/>
+                </con:request>
+            </con:method>
+        </con:resource>
+        <con:resource name="Wishlists" path="/api/wishlists" id="a4b7e78b-7019-48c8-ba9c-0648dc4502a3">
+            <con:params/>
+            <con:settings/>
+            <con:parameters/>
+            <con:method name="CreateWishlist" id="a0a298ce-6c87-4c81-8f76-9b1fbf255ac1" method="POST">
+                <con:params/>
+                <con:settings/>
+                <con:parameters/>
+                <con:representation type="REQUEST">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:params/>
+                </con:representation>
+                <con:representation type="RESPONSE">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:status>200</con:status>
+                    <con:params/>
+                </con:representation>
+                <con:request name="CreateWishlist" id="3d23f0e1-a1b6-47a9-a801-78fc91db2eaf" mediaType="application/json">
+                    <con:settings/>
+                    <con:encoding>UTF-8</con:encoding>
+                    <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                    <con:request>{"title":"SoapUI wishlist","description":"created from SoapUI"}</con:request>
+                    <con:credentials>
+                        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                        <con:authType>No Authorization</con:authType>
+                    </con:credentials>
+                    <con:parameters/>
+                </con:request>
+            </con:method>
+            <con:method name="GetMyWishlists" id="ec7943c1-53ad-4882-87e4-bd3835c512db" method="GET">
+                <con:params/>
+                <con:settings/>
+                <con:parameters/>
+                <con:representation type="RESPONSE">
+                    <con:mediaType>application/json</con:mediaType>
+                    <con:status>200</con:status>
+                    <con:params/>
+                </con:representation>
+                <con:request name="GetMyWishlists" id="5acf1023-41d1-4740-bd1d-853a9f81b697" mediaType="application/json">
+                    <con:settings/>
+                    <con:encoding>UTF-8</con:encoding>
+                    <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                    <con:request/>
+                    <con:credentials>
+                        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                        <con:authType>No Authorization</con:authType>
+                    </con:credentials>
+                    <con:parameters/>
+                </con:request>
+            </con:method>
+        </con:resource>
+    </con:interface>
+    <con:testSuite id="0c9901c3-4529-4cf8-8810-7a8ef1950c22" name="Wishlist API tests">
+        <con:settings/>
+        <con:runType>SEQUENTIAL</con:runType>
+        <con:testCase id="1a2508ce-555d-406e-ac5a-40d089cc14b9" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="TC-01 Регистрация, логин, списки желаний" searchProperties="true" timeout="0">
+            <con:settings/>
+            <con:testStep type="groovy" name="SetUsername" id="fee4b13f-c5eb-4065-8b66-943a2c787584">
+                <con:settings/>
+                <con:config>
+                    <script>def ts = System.currentTimeMillis()
+                        context.testCase.setPropertyValue("username", "soapui" + ts)
+                        context.testCase.setPropertyValue("password", "Secret123")</script>
+                </con:config>
+            </con:testStep>
+            <con:testStep type="restrequest" name="Register" id="f22dcfdf-ca3f-45f9-952d-864075bd0e72">
+                <con:settings/>
+                <con:config service="Wishlist API" resourcePath="/api/auth/register" methodName="Register" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                    <con:restRequest name="Register" id="80490ca1-5a44-49ea-beaf-1cbb51527a10" mediaType="application/json" postQueryString="false">
+                        <con:settings>
+                            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+                        </con:settings>
+                        <con:encoding>UTF-8</con:encoding>
+                        <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                        <con:request>{"username":"${#TestCase#username}","email":"${#TestCase#username}@example.com","password":"${#TestCase#password}"}</con:request>
+                        <con:originalUri>https://api.wishlist.otus.kartushin.su/api/auth/register</con:originalUri>
+                        <con:assertion type="Valid HTTP Status Codes" id="e424d1ff-fc53-43d9-bc43-56e9be5747f1" name="Valid HTTP Status Codes">
+                            <con:settings/>
+                            <con:configuration>
+                                <codes>200</codes>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:assertion type="Simple Contains" id="1185b275-c483-4427-a73b-e7fea21adde5" name="Contains">
+                            <con:configuration>
+                                <token>успешно</token>
+                                <ignoreCase>false</ignoreCase>
+                                <useRegEx>false</useRegEx>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:credentials>
+                            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                            <con:authType>No Authorization</con:authType>
+                        </con:credentials>
+                        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+                        <con:parameters/>
+                    </con:restRequest>
+                </con:config>
+            </con:testStep>
+            <con:testStep type="restrequest" name="Login" id="944d8868-7330-43db-a435-d5e5ea6bac9a">
+                <con:settings/>
+                <con:config service="Wishlist API" resourcePath="/api/auth/login" methodName="Login" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                    <con:restRequest name="Login" id="37723d1f-5e9d-4df1-83de-65936de481a4" mediaType="application/json" postQueryString="false">
+                        <con:settings>
+                            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+                        </con:settings>
+                        <con:encoding>UTF-8</con:encoding>
+                        <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                        <con:request>{"username":"${#TestCase#username}","password":"${#TestCase#password}"}</con:request>
+                        <con:originalUri>https://api.wishlist.otus.kartushin.su/api/auth/login</con:originalUri>
+                        <con:assertion type="Valid HTTP Status Codes" id="c51b2e7a-e3de-4a4b-8fb4-ed6cef075001" name="Valid HTTP Status Codes">
+                            <con:settings/>
+                            <con:configuration>
+                                <codes>200</codes>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:assertion type="Simple Contains" id="39facbb2-93d3-43df-b8ab-b1c5dc2e4384" name="Contains">
+                            <con:configuration>
+                                <token>"token"</token>
+                                <ignoreCase>false</ignoreCase>
+                                <useRegEx>false</useRegEx>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:credentials>
+                            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                            <con:authType>No Authorization</con:authType>
+                        </con:credentials>
+                        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+                        <con:parameters/>
+                    </con:restRequest>
+                </con:config>
+            </con:testStep>
+            <con:testStep type="groovy" name="SaveToken" id="72a0b1d0-bc1f-4e90-ba07-0489953faa6f">
+                <con:settings/>
+                <con:config>
+                    <script>import groovy.json.JsonSlurper
+                        def resp = context.expand('${Login#Response}')
+                        def json = new JsonSlurper().parseText(resp)
+                        context.testCase.setPropertyValue("token", json.token)</script>
+                </con:config>
+            </con:testStep>
+            <con:testStep type="restrequest" name="CreateWishlist" id="a44c9edb-5a09-409e-b085-db9c1703d541">
+                <con:settings/>
+                <con:config service="Wishlist API" resourcePath="/api/wishlists" methodName="CreateWishlist" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                    <con:restRequest name="CreateWishlist" id="3d23f0e1-a1b6-47a9-a801-78fc91db2eaf" mediaType="application/json" postQueryString="false">
+                        <con:settings>
+                            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;con:entry key="Authorization" value="Bearer ${#TestCase#token}" xmlns:con="http://eviware.com/soapui/config"/></con:setting>
+                        </con:settings>
+                        <con:encoding>UTF-8</con:encoding>
+                        <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                        <con:request>{"title":"SoapUI wishlist","description":"created from SoapUI"}</con:request>
+                        <con:originalUri>https://api.wishlist.otus.kartushin.su/api/wishlists</con:originalUri>
+                        <con:assertion type="Valid HTTP Status Codes" id="12be36a7-cf99-49ae-87de-cbd4baa2aa54" name="Valid HTTP Status Codes">
+                            <con:settings/>
+                            <con:configuration>
+                                <codes>200</codes>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:assertion type="Simple Contains" id="7a7c4a8c-e310-4af4-9f9f-f2761a756b29" name="Contains">
+                            <con:configuration>
+                                <token>SoapUI wishlist</token>
+                                <ignoreCase>false</ignoreCase>
+                                <useRegEx>false</useRegEx>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:credentials>
+                            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                            <con:authType>No Authorization</con:authType>
+                        </con:credentials>
+                        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+                        <con:parameters/>
+                    </con:restRequest>
+                </con:config>
+            </con:testStep>
+            <con:testStep type="restrequest" name="GetMyWishlists" id="3e3bb48a-3a35-4917-aee1-0d9d5e5c35b1">
+                <con:settings/>
+                <con:config service="Wishlist API" resourcePath="/api/wishlists" methodName="GetMyWishlists" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                    <con:restRequest name="GetMyWishlists" id="5acf1023-41d1-4740-bd1d-853a9f81b697" mediaType="application/json">
+                        <con:settings>
+                            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;con:entry key="Authorization" value="Bearer ${#TestCase#token}" xmlns:con="http://eviware.com/soapui/config"/></con:setting>
+                        </con:settings>
+                        <con:encoding>UTF-8</con:encoding>
+                        <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                        <con:request/>
+                        <con:originalUri>https://api.wishlist.otus.kartushin.su/api/wishlists</con:originalUri>
+                        <con:assertion type="Valid HTTP Status Codes" id="6d3dfc0a-5e36-48f7-976a-65c546851b92" name="Valid HTTP Status Codes">
+                            <con:settings/>
+                            <con:configuration>
+                                <codes>200</codes>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:assertion type="Simple Contains" id="24e9418a-9e1a-4132-b553-45402764604d" name="Contains">
+                            <con:configuration>
+                                <token>SoapUI wishlist</token>
+                                <ignoreCase>false</ignoreCase>
+                                <useRegEx>false</useRegEx>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:credentials>
+                            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                            <con:authType>No Authorization</con:authType>
+                        </con:credentials>
+                        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+                        <con:parameters/>
+                    </con:restRequest>
+                </con:config>
+            </con:testStep>
+            <con:properties>
+                <con:property>
+                    <con:name>username</con:name>
+                    <con:value>soapui1796324786669</con:value>
+                </con:property>
+                <con:property>
+                    <con:name>password</con:name>
+                    <con:value>Secret123</con:value>
+                </con:property>
+                <con:property>
+                    <con:name>token</con:name>
+                    <con:value>eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJzb2FwdWkxNzk2MzI0Nzg2NjY5IiwiaWF0IjoxNzk2MzI0Nzg2LCJleHAiOjE3OTY0MTExODZ9.ThXRSqas2eoHnQaz3Oh7ZMbHjBP2Yrx3ml-VuVm2921DII0FbHS_P71PQhLgQ2zu</con:value>
+                </con:property>
+            </con:properties>
+            <con:reportParameters/>
+        </con:testCase>
+        <con:testCase id="3a20f716-5851-4b91-a5db-fc205ef76591" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="TC-02 Негативный: неверный пароль (BUG-02)" searchProperties="true" timeout="0">
+            <con:settings/>
+            <con:testStep type="restrequest" name="REST Request" id="8e75644f-db16-4a60-bd30-ae558207e342">
+                <con:settings/>
+                <con:config service="Wishlist API" resourcePath="/api/auth/login" methodName="Login" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                    <con:restRequest name="REST Request" id="37723d1f-5e9d-4df1-83de-65936de481a4" mediaType="application/json" postQueryString="false">
+                        <con:settings>
+                            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+                        </con:settings>
+                        <con:encoding>UTF-8</con:encoding>
+                        <con:endpoint>https://api.wishlist.otus.kartushin.su</con:endpoint>
+                        <con:request>{"username":"nobody_user","password":"WrongPassword1"}</con:request>
+                        <con:originalUri>https://api.wishlist.otus.kartushin.su/api/auth/login</con:originalUri>
+                        <con:assertion type="Valid HTTP Status Codes" name="Valid HTTP Status Codes" id="969df734-04e6-43ae-8205-aef8f6fd9ea4">
+                            <con:settings/>
+                            <con:configuration>
+                                <codes>200</codes>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:assertion type="Response SLA Assertion" id="845af1a3-e42a-4c04-936f-cf8156133b6c" name="Response SLA">
+                            <con:configuration>
+                                <SLA>200</SLA>
+                            </con:configuration>
+                        </con:assertion>
+                        <con:credentials>
+                            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+                            <con:authType>No Authorization</con:authType>
+                        </con:credentials>
+                        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+                        <con:parameters/>
+                    </con:restRequest>
+                </con:config>
+            </con:testStep>
+            <con:properties/>
+            <con:reportParameters/>
+        </con:testCase>
+        <con:properties/>
+        <con:reportParameters/>
+    </con:testSuite>
+    <con:requirements/>
+    <con:properties/>
+    <con:wssContainer/>
+    <con:databaseConnectionContainer/>
+    <con:jmsConnectionContainer/>
+    <con:oAuth2ProfileContainer/>
+    <con:oAuth1ProfileContainer/>
+    <con:reporting>
+        <con:xmlTemplates/>
+        <con:parameters/>
+    </con:reporting>
+    <con:sensitiveInformation/>
+    <con:authRepository/>
+    <con:tags/>
+</con:soapui-project>
